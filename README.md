@@ -262,6 +262,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Fairlearn](https://github.com/fairlearn/fairlearn) - A Python package to assess and improve fairness of machine learning models.
 * [Opacus](https://github.com/pytorch/opacus) - A library that enables training PyTorch models with differential privacy.
 * [TensorFlow Privacy](https://github.com/tensorflow/privacy) - Library for training machine learning models with privacy for training data.
+* [insurance-fairness](https://github.com/burning-cost/insurance-fairness) - FCA proxy discrimination auditing for insurance pricing models. Detects protected characteristic proxies in rating factors. MIT licensed. Available on PyPI.
 
 ## Model Interpretability
 
